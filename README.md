@@ -1,7 +1,8 @@
 # Classificação de Notícias Falsas em Português Brasileiro: Um 
 Estudo Comparativo de Grandes Modelos de Linguagem
 
-Este repositório reúne o código e os materiais complementares utilizados no Trabalho de Conclusão de Curso **“Avaliação Comparativa de Grandes Modelos de Linguagem (LLMs) para Classificação de Notícias Falsas em Português do Brasil”**, desenvolvido no curso de Engenharia da Computação da Universidade Federal do Pará (UFPA).
+Este repositório reúne o código e os materiais complementares utilizados no Trabalho de Conclusão de Curso **“Classificação de Notícias Falsas em Português Brasileiro: Um 
+Estudo Comparativo de Grandes Modelos de Linguagem”**, desenvolvido no curso de Engenharia da Computação da Universidade Federal do Pará (UFPA).
 
 ## Objetivo
 
